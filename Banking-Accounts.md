@@ -9,6 +9,7 @@
       - [gerar saldo para account](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#gerar-saldo-para-account)
 * [Keywords Asserts](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#keywords-asserts)
    - [validar debito na account](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#validar-debito-na-account)
+   - [validar credito na account](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#validar-credito-na-account)
 
 
 # Objetivo
@@ -115,6 +116,47 @@ Para que os Arguments account_balance_initial e account_balance_final sejam info
   ${account_balance_final}  Set Variable    ${account_balance}
 
   validar debito na account    account_balance_initial=${account_balance_initial}
+  ...                          account_balance_final=${account_balance_final}
+  ...                          amount=${amount}
+```
+___
+
+   - ### validar credito na account
+
+Keyword responsável por validar se após uma operação de crédito (PIX, TED, P2P, etc), se a conta do holder utilizado no teste foi sensibilizada.
+
+
+* **Resource**: 
+  - accounts/asserts.robot
+
+* **Arguments**:
+  - account_balance_initial
+  - account_balance_final
+  - amount
+
+* **Observação**:
+
+Para que os Arguments account_balance_initial e account_balance_final sejam informados, se faz necessário a execução da Keyword [buscar account balance](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#buscar-account-balance) antes e depois da execução de um débito, conforme exemplo abaixo. 
+
+   - Antes do Crédito
+```Robot
+  criar chave pix ativa    holder_type=individual
+  ...                      pix_type=email
+
+  buscar account balance     marketplace_external_key=${marketplace_external_key}
+  ...                        account_external_key=${account_external_key}
+
+  ${account_balance_initial}  Set Variable    ${account_balance}
+```
+
+   - Depois do Crédito
+```Robot
+  buscar account balance     marketplace_external_key=${marketplace_external_key}
+  ...                        account_external_key=${account_external_key}
+
+  ${account_balance_final}  Set Variable    ${account_balance}
+
+  validar credito na account    account_balance_initial=${account_balance_initial}
   ...                          account_balance_final=${account_balance_final}
   ...                          amount=${amount}
 ```
