@@ -15,7 +15,7 @@ Nessa sessão estarão contida todas as keywords relacionadas a execução das r
 
 
 # Keyword APIs
- Abaixo, estarão descritas todas as keywords referentes as requisições da aplicação Banking Accounts, assim como todos as variáveis de entrada ([Arguments]) e todas as variáveis de saídas.
+ Abaixo, estarão descritas todas as keywords referentes as requisições da aplicação Banking Accounts, assim como todos as variáveis de entrada (Arguments) e todas as variáveis de saídas (Global Variables).
 
 As keywords estarão separadas por verbos http, para facilitar a busca de cada uma delas.
 
@@ -34,6 +34,8 @@ Esse request pode ser utilizado cono pré-requisito para validações de débito
 * **Arguments**:
   - account_external_key
 
+* **Global Variables**:
+  - account_balance
 
 - ### buscar account por holder
 
@@ -46,7 +48,7 @@ Keyword responsável por buscar os dados da conta de um holder, informando o **h
 * **Arguments**:
   - holder_external_key
 
-* ***Global Variables***
+* **Global Variables**
   - account_external_key
   - account_number
   - account_rounting_number
@@ -66,17 +68,8 @@ Keyword responsável pela geração de saldo nas contas dos holders de Banking. 
   - marketplace_external_key
   - account_external_key
 
-
-   - ### buscar account por holder
-
-Keyword responsável buscar os dados de uma account de um holder. Passando somente o **holder_external_key**. 
-
-* **Resource**: 
-  - accounts_get_accounts_by_holder.robot
-
-* **Arguments**:
-  - marketplace_external_key
-  - holder_external_key
+* **Global Variables**
+  - account_balance
 
 
 ___
