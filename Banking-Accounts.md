@@ -55,7 +55,7 @@ Keyword responsável por buscar os dados da conta de um holder, informando o **h
   - account_number
   - account_rounting_number
 
-___
+
 ___
 
 * ## POST
