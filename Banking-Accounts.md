@@ -32,7 +32,7 @@ _
   - account_generate_balance.robot
 
 * **Arguments**:
-  -account_external_key
+  - account_external_key
 
 
 
