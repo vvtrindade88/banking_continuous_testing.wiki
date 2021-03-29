@@ -12,6 +12,9 @@ Nessa sessão estarão contida todas as keywords relacionadas a execução das r
 
 
 ## Keyword APIs
+### GET
 
+
+### POST
 
 ## Keywords Asserts
