@@ -24,10 +24,10 @@ As keywords estarão separadas por verbos http, para facilitar a busca de cada u
 * ## POST
    - ### gerar saldo para account
 
-**Resource**: account_generate_balance.robot
+* **Resource**: account_generate_balance.robot
 
 
-**Arguments**
+* **Arguments**:
 > account_external_key
 
 
