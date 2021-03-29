@@ -78,3 +78,18 @@ Keyword responsável pela geração de saldo nas contas dos holders de Banking. 
 ___
 
 # Keywords Asserts
+   - ### validar debito na account
+
+Keyword responsável por validar se após uma operação de debito (PIX, TED, P2P, etc), se a conta do holder utilizado no teste foi sensibilizada.
+
+
+* **Resource**: 
+  - accounts/asserts.robot
+
+* **Arguments**:
+  - account_balance_initial
+  - account_balance_final
+  - amount
+
+* **Observação**
+Para que os Arguments account_balance_initial e account_balance_final sejam informados, se faz necessário a execução da Keyword [buscar account balance](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#buscar-account-balance) antes e depois da execução de um débito, conforme exemplo abaixo. 
