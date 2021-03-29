@@ -8,7 +8,7 @@
   - [POST](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#post)
       - [gerar saldo para account](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#gerar-saldo-para-account)
 * [Keywords Asserts](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#keywords-asserts)
-      - [validar debito na account](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#validar-debito-na-account)
+   - [validar debito na account](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#validar-debito-na-account)
 
 
 # Objetivo
