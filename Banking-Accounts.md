@@ -97,7 +97,7 @@ Para que os Arguments account_balance_initial e account_balance_final sejam info
 
    - Antes do Débito
 ```Robot
-   criar chave pix ativa    holder_type=individual
+  criar chave pix ativa    holder_type=individual
   ...                      pix_type=email
 
   buscar account balance     marketplace_external_key=${marketplace_external_key}
