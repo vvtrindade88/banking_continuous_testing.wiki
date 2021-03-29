@@ -14,6 +14,8 @@ Nessa sessão estarão contida todas as keywords relacionadas a execução das r
 ## Keyword APIs
  Abaixo, estarão descritas todas as keywords referentes as requisições da aplicação Banking Accounts, assim como todos as variáveis de entrada ([Arguments]) e todas as variáveis de saídas.
 
+As keywords estarão separadas por verbos http, para facilitar a busca de cada uma delas.
+
 
 * ### GET
 
