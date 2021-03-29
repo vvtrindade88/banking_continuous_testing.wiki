@@ -3,7 +3,7 @@
 * [Objetivo](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#objetivo)
 * [Keyword APIs](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#keyword-apis)
   - [GET](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#get)
-      - (buscar account balance)[https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#buscar-account-balance]
+      - [buscar account balance](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#buscar-account-balance)
   - [POST](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#post)
       - [gerar saldo para account](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#gerar-saldo-para-account)
 * [Keywords Asserts](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#keywords-asserts)
