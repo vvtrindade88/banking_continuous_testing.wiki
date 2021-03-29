@@ -104,7 +104,7 @@ criar chave pix ativa    holder_type=individual
   ...                        account_external_key=${account_external_key}
 
   ${account_balance_initial}  Set Variable    ${account_balance}
-
+```
 
    - Depois do Débito
 ```Robot
@@ -116,3 +116,4 @@ buscar account balance     marketplace_external_key=${marketplace_external_key}
   validar debito na account    account_balance_initial=${account_balance_initial}
   ...                          account_balance_final=${account_balance_final}
   ...                          amount=${amount}
+```
