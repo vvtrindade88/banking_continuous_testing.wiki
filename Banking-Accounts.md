@@ -97,7 +97,7 @@ Para que os Arguments account_balance_initial e account_balance_final sejam info
 
    - Antes do Débito
 ```Robot
-criar chave pix ativa    holder_type=individual
+   criar chave pix ativa    holder_type=individual
   ...                      pix_type=email
 
   buscar account balance     marketplace_external_key=${marketplace_external_key}
@@ -108,7 +108,7 @@ criar chave pix ativa    holder_type=individual
 
    - Depois do Débito
 ```Robot
-buscar account balance     marketplace_external_key=${marketplace_external_key}
+  buscar account balance     marketplace_external_key=${marketplace_external_key}
   ...                        account_external_key=${account_external_key}
 
   ${account_balance_final}  Set Variable    ${account_balance}
