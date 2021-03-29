@@ -24,7 +24,7 @@ As keywords estarão separadas por verbos http, para facilitar a busca de cada u
 * ## POST
    - ### gerar saldo para account
 
-Keyword responsável pela geração de saldo nas contas dos holders de Banking. Deverá receber a account_external_key (obrigatório) para que o saldo seja gerado.
+Keyword responsável pela geração de saldo nas contas dos holders de Banking. Deverá receber a **account_external_key** (obrigatório) para que o saldo seja gerado.
 
 
 * **Resource**: 
