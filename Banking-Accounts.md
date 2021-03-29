@@ -24,7 +24,12 @@ As keywords estarão separadas por verbos http, para facilitar a busca de cada u
 * ## POST
    - ### gerar saldo para account
 
-**Arquivo**: account_generate_balance.robot
+**Resource**: account_generate_balance.robot
+
+
+**Arguments**
+> account_external_key
+
 
 Keyword responsável pela geração de saldo nas contas dos holders de Banking
 
