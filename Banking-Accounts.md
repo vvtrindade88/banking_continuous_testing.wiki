@@ -37,6 +37,8 @@ Esse request pode ser utilizado cono pré-requisito para validações de débito
 * **Global Variables**:
   - account_balance
 
+___
+
 - ### buscar account por holder
 
 Keyword responsável por buscar os dados da conta de um holder, informando o **holder_external_key**. 
