@@ -11,16 +11,19 @@
    - [validar debito na account](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#validar-debito-na-account)
    - [validar credito na account](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#validar-credito-na-account)
 
+___
 
 # Objetivo
 Nessa sessão estarão contida todas as keywords relacionadas a execução das requisições e os asserts implementados para a aplicação Banking Accounts.
 
+___
 
 # Keyword APIs
  Abaixo, estarão descritas todas as keywords referentes as requisições da aplicação Banking Accounts, assim como todos as variáveis de entrada (Arguments) e todas as variáveis de saídas (Global Variables).
 
 As keywords estarão separadas por verbos http, para facilitar a busca de cada uma delas.
 
+___
 
 * ## GET
 - ### buscar account balance
