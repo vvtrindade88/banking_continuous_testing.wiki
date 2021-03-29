@@ -4,6 +4,7 @@
 * [Keyword APIs](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#keyword-apis)
   - [GET](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#get)
   - [POST](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#post)
+      - [gerar saldo para account](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#gerar-saldo-para-account)
 * [Keywords Asserts](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#keywords-asserts)
 
 
@@ -11,21 +12,24 @@
 Nessa sessão estarão contida todas as keywords relacionadas a execução das requisições e os asserts implementados para a aplicação Banking Accounts.
 
 
-## Keyword APIs
+# Keyword APIs
  Abaixo, estarão descritas todas as keywords referentes as requisições da aplicação Banking Accounts, assim como todos as variáveis de entrada ([Arguments]) e todas as variáveis de saídas.
 
 As keywords estarão separadas por verbos http, para facilitar a busca de cada uma delas.
 
 
-* ### GET
+* ## GET
 
 
-* ### POST
+* ## POST
+   - ### gerar saldo para account
 
-> gerar saldo para account
+**Arquivo**: account_generate_balance.robot
+
+Keyword responsável pela geração de saldo nas contas dos holders de Banking
 
 
 
 
 
-## Keywords Asserts
+# Keywords Asserts
