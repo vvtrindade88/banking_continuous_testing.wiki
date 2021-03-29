@@ -19,6 +19,18 @@ As keywords estarão separadas por verbos http, para facilitar a busca de cada u
 
 
 * ## GET
+   - ### buscar account balance
+
+Keyword responsável buscar o saldo (balance) de uma conta, através da **account_external_key**. 
+
+Esse request pode ser utilizado cono pré-requisito para validações de débito e crédito.
+
+
+* **Resource**: 
+  - account_get_balance.robot
+
+* **Arguments**:
+  - account_external_key
 
 
 * ## POST
@@ -31,6 +43,7 @@ Keyword responsável pela geração de saldo nas contas dos holders de Banking. 
   - account_generate_balance.robot
 
 * **Arguments**:
+  - marketplace_external_key
   - account_external_key
 
 
