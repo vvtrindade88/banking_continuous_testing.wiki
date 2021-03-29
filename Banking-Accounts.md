@@ -28,10 +28,11 @@ Keyword responsável pela geração de saldo nas contas dos holders de Banking
 
 _
 
-* **Resource**: account_generate_balance.robot
+* **Resource**: 
+  - account_generate_balance.robot
 
 * **Arguments**:
-> account_external_key
+  -account_external_key
 
 
 
