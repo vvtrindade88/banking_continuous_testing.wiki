@@ -83,6 +83,9 @@ Keyword responsável pela geração de saldo nas contas dos holders de Banking. 
 ___
 
 # Keywords Asserts
+
+Abaixo, estarão descritas todas as keywords referentes aos asserts realizados na aplicação Banking Accounts, assim como todos as variáveis de entrada (Arguments).
+
    - ### validar debito na account
 
 Keyword responsável por validar se após uma operação de debito (PIX, TED, P2P, etc), se a conta do holder utilizado no teste foi sensibilizada.
