@@ -1,9 +1,7 @@
 # Sumário
 
 * [Objetivo](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#objetivo)
-
 * [Keyword APIs](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#keyword-apis)
-
 * [Keywords Asserts](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#keywords-asserts)
 
 
