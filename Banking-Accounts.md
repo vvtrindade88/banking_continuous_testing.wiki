@@ -95,7 +95,18 @@ Keyword responsável por validar se após uma operação de debito (PIX, TED, P2
 
 Para que os Arguments account_balance_initial e account_balance_final sejam informados, se faz necessário a execução da Keyword [buscar account balance](https://github.com/vvtrindade88/banking_continuous_testing/wiki/Banking-Accounts#buscar-account-balance) antes e depois da execução de um débito, conforme exemplo abaixo. 
 
+   - Antes do Débito
+```Robot
+criar chave pix ativa    holder_type=individual
+  ...                      pix_type=email
 
+  buscar account balance     marketplace_external_key=${marketplace_external_key}
+  ...                        account_external_key=${account_external_key}
+
+  ${account_balance_initial}  Set Variable    ${account_balance}
+
+
+   - Depois do Débito
 ```Robot
 buscar account balance     marketplace_external_key=${marketplace_external_key}
   ...                        account_external_key=${account_external_key}
