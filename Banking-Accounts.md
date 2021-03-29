@@ -35,6 +35,8 @@ Esse request pode ser utilizado cono pré-requisito para validações de débito
   - account_external_key
 
 
+
+
 * ## POST
    - ### gerar saldo para account
 
@@ -48,6 +50,17 @@ Keyword responsável pela geração de saldo nas contas dos holders de Banking. 
   - marketplace_external_key
   - account_external_key
 
+
+   - ### buscar account por holder
+
+Keyword responsável buscar os dados de uma account de um holder. Passando somente o **holder_external_key**. 
+
+* **Resource**: 
+  - accounts_get_accounts_by_holder.robot
+
+* **Arguments**:
+  - marketplace_external_key
+  - holder_external_key
 
 
 
