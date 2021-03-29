@@ -21,7 +21,7 @@ As keywords estarão separadas por verbos http, para facilitar a busca de cada u
 
 
 * ## GET
-   - ### buscar account balance
+- ### buscar account balance
 
 Keyword responsável buscar o saldo (balance) de uma conta, através da **account_external_key**. 
 
@@ -35,7 +35,23 @@ Esse request pode ser utilizado cono pré-requisito para validações de débito
   - account_external_key
 
 
+- ### buscar account por holder
 
+Keyword responsável por buscar os dados da conta de um holder, informando o **holder_external_key**. 
+
+
+* **Resource**: 
+  - accounts_get_accounts_by_holder.robot
+
+* **Arguments**:
+  - holder_external_key
+
+* ***Global Variables***
+  - account_external_key
+  - account_number
+  - account_rounting_number
+
+---
 
 * ## POST
    - ### gerar saldo para account
@@ -63,6 +79,6 @@ Keyword responsável buscar os dados de uma account de um holder. Passando somen
   - holder_external_key
 
 
-
+___
 
 # Keywords Asserts
